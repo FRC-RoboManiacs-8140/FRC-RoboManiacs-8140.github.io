@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme {
+    --font-dm-sans: "DM Sans", sans-serif;
+    --color-maniac-blue: #1c37be;
+    --color-maniac-green: #53af29;
+}
