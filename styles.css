@@ -4,4 +4,23 @@
     --font-dm-sans: "DM Sans", sans-serif;
     --color-maniac-blue: #1c37be;
     --color-maniac-green: #53af29;
+    --color-maniac-dblue: #0e1c5f;
+    --color-maniac-dgreen: #2a5815;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-infinite {
+  animation: marquee-scroll 18s linear infinite;
+}
+
+.marquee-container:hover .animate-marquee-infinite {
+  animation-play-state: paused;
 }
