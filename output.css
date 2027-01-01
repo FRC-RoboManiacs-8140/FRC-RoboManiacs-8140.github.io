@@ -348,6 +348,9 @@
   .whitespace-nowrap {
     white-space: nowrap;
   }
+  .text-maniac-blue {
+    color: var(--color-maniac-blue);
+  }
   .text-maniac-green {
     color: var(--color-maniac-green);
   }
@@ -365,6 +368,9 @@
     outline-width: 1px;
   }
   @media (hover: hover) {
+    .hover\:bg-maniac-dblue:hover {
+      background-color: var(--color-maniac-dblue);
+    }
     .hover\:bg-maniac-dgreen:hover {
       background-color: var(--color-maniac-dgreen);
     }
