@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         opacity: 0,
         scale: 0.5,
         duration: 1,
-        delay: 0.75
+        delay: 0.5
     });
     gsap.from(".sponsored-h2", {
         scrollTrigger: ".we-are",
@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         opacity: 0,
         scale: 0.5,
         duration: 1,
-        delay: 1
+        delay: 0.5
     });
     gsap.from(".join-us-section img", {
         scrollTrigger: ".join-us-section",
@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         opacity: 0,
         scale: 0.5,
         duration: 1,
-        delay: 1
+        delay: 0.5
     });
     gsap.from(".join-us-section h2, .join-us-section p, .join-us-section a", {
         scrollTrigger: ".join-us-section",
