@@ -21,6 +21,7 @@
     --font-weight-medium: 500;
     --font-weight-bold: 700;
     --font-weight-black: 900;
+    --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
@@ -29,6 +30,7 @@
     --color-maniac-blue: #1c37be;
     --color-maniac-green: #53af29;
     --color-maniac-dblue: #0e1c5f;
+    --color-maniac-dgreen: #2a5815;
   }
 }
 @layer base {
@@ -183,6 +185,12 @@
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
   .flex {
     display: flex;
   }
@@ -246,6 +254,9 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
   .rounded-xl {
     border-radius: var(--radius-xl);
   }
@@ -273,6 +284,9 @@
   }
   .bg-no-repeat {
     background-repeat: no-repeat;
+  }
+  .p-2 {
+    padding: calc(var(--spacing) * 2);
   }
   .p-3 {
     padding: calc(var(--spacing) * 3);
@@ -346,6 +360,14 @@
   .outline {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
+  }
+  @media (hover: hover) {
+    .hover\:bg-maniac-dgreen:hover {
+      background-color: var(--color-maniac-dgreen);
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
   }
   @media (width >= 48rem) {
     .md\:grid-cols-2 {
